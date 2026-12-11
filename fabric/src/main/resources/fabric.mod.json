@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 1,
+  "id": "customwindowtitle",
+  "version": "${version}",
+  "name": "Custom Window Title (Continued)",
+  "description": "Unofficial Minecraft 26.3/26.4 continuation of Custom Window Title (Fabric & NeoForge). Customize the Minecraft window title with dynamic tokens and custom PNG icons.",
+  "authors": [
+    "chylex",
+    "YuMageMC (Community Continuation)"
+  ],
+  "contact": {
+    "homepage": "https://github.com/MageY-mc/custom-window-title-continued",
+    "sources": "https://github.com/MageY-mc/custom-window-title-continued",
+    "issues": "https://github.com/MageY-mc/custom-window-title-continued/issues"
+  },
+  "license": "Unlicense",
+  "icon": "assets/customwindowtitle/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "chylex.customwindowtitle.fabric.CustomWindowTitle"
+    ]
+  },
+  "mixins": [
+    "customwindowtitle.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.20.0",
+    "minecraft": ">=26.3",
+    "java": ">=25"
+  }
+}

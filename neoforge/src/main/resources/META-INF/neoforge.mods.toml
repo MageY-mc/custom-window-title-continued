@@ -1,0 +1,31 @@
+modLoader = "javafml"
+loaderVersion = "[4,)"
+license = "Unlicense"
+
+[[mods]]
+modId = "customwindowtitle"
+version = "${version}"
+displayName = "Custom Window Title (Continued)"
+authors = "chylex (Original Author); YuMageMC (Community Continuation)"
+description = '''
+Unofficial community continuation of Custom Window Title for Minecraft 26.3+ (Fabric & NeoForge).
+Customize the Minecraft game window title using tokens and load a custom PNG window icon.
+'''
+iconFile = "assets/customwindowtitle/icon.png"
+
+[[mixins]]
+config = "customwindowtitle.mixins.json"
+
+[[dependencies.customwindowtitle]]
+modId = "neoforge"
+type = "required"
+versionRange = "[26.3,)"
+ordering = "NONE"
+side = "CLIENT"
+
+[[dependencies.customwindowtitle]]
+modId = "minecraft"
+type = "required"
+versionRange = "[26.3,)"
+ordering = "NONE"
+side = "CLIENT"

@@ -1,0 +1,13 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "chylex.customwindowtitle.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "client": [
+    "DisableVanillaTitle",
+    "InitializeCustomIcon"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
